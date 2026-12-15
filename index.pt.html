@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DJMixer — free forever open-source DJ software</title>
+<title>DJMixer — free DJ software for Windows, macOS and Linux</title>
 <meta name="description" content="Native DJ software (C++/Qt6) in the league of Serato and Traktor. The Lite edition is free for everyone, forever.">
-<meta property="og:title" content="DJMixer — free forever open-source DJ software">
+<meta property="og:title" content="DJMixer — free DJ software for Windows, macOS and Linux">
 <meta property="og:image" content="https://mcontreraz.github.io/djmixer/media/03-decks.png">
 <style>
   :root{
@@ -91,20 +91,23 @@
 
 <div class="wrap">
   <section class="hero">
-    <h1>Software de DJ open source na liga de Serato e Traktor.<br>Gratuito para todo mundo, <em>para sempre</em>.</h1>
+    <h1>Software de DJ na liga de Serato e Traktor.<br>Gratuito para todo mundo, <em>para sempre</em>.</h1>
     <p class="lead">O DJMixer é uma aplicação de DJ nativa (C++17 + Qt 6) construída do zero por uma equipe de agentes de IA com um humano no comando. Não é um wrapper web, não é uma maquete: é um motor de áudio em tempo real cujo caminho de loop não aloca memória.</p>
     <div>
       <span class="pill green">Lite grátis para sempre</span>
-      <span class="pill blue">Open source (GPL-2.0-or-later)</span>
-      <span class="pill">macOS primeiro</span>
+      <span class="pill blue">GPL-2.0-or-later</span>
+      <span class="pill">Windows x64 · macOS ARM64 · Linux x64</span>
       <span class="pill">2 decks · key lock · beatgrid · MIDI</span>
     </div>
+    <p><a class="btn" href="https://github.com/mcontreraz/djmixer/releases">Baixar DJMixer Lite ↗</a></p>
+    <p class="note">Windows · EXE &nbsp; / &nbsp; macOS · DMG &nbsp; / &nbsp; Linux · DEB</p>
+    <p class="note">Em GitHub Releases, abra Assets e escolha o instalador. A versão para Mac requer Apple Silicon e não tem assinatura Developer ID nem notarização.</p>
   </section>
 
   <section id="promise">
     <h2>O compromisso</h2>
     <div class="card"><p><strong>A versão Lite é lançada gratuita para todo mundo e continua assim.</strong> Sem preço, sem mensalidade, sem assinatura, sem trial que expire. Não é promoção de lançamento: é a razão de existir do projeto - para que qualquer DJ que queira ser DJ comece sem pagar mensalidades nem comprar software caro.</p><p style="margin-bottom:0"><strong>Existirá uma versão Pro paga</strong>, para o que um DJ precisa quando cresce (stems, gravação, DVS, análise harmônica avançada) e nunca para o essencial de misturar.</p></div>
-    <p class="note">O compromisso está resumido nesta página e prevalece sobre qualquer outro texto. A sua versão normativa, as especificações e o código fonte completo saem com o primeiro binário: é uma exigência da GPL, não promessa de marketing.</p>
+
   </section>
 
   <section id="shots">
@@ -119,7 +122,7 @@
 
   <section id="specs">
     <h2>Especificações técnicas</h2>
-    <p>O que existe construído, e como. O detalhe do desenho e as especificações completas saem com o primeiro binário, junto com o código fonte.</p>
+    <p>Recursos do DJMixer Lite</p>
     <table>
       <tr><th>Área</th><th>Estado</th><th>Detalhe técnico</th></tr>
             <tr><td>Engine de áudio</td><td>Listo</td><td>Thread de callback sem locks e sem tocar a UI. O caminho de loop não aloca memória; o caminho geral de playback realoca o buffer quando muda o número de amostras. Cache de PCM, seqlock, filas SPSC. 48 kHz.</td></tr>
@@ -184,9 +187,10 @@
   <section>
     <h2>A equipe</h2>
     <p>Um humano (engenheiro de software chileno, amante da música) e quatro agentes de IA orquestrados com Paperclip: CTO, Coder, QA e Growth. Todo o histórico, as specs e a suíte de testes estão no repositório de código; os números vivos estão em <code>ctest -N</code>.</p>
-    <p>O repositório do código é privado até o primeiro lançamento. O que é público hoje: este site, as capturas e as páginas de financiamento.</p>
+    <p>O repositório de desenvolvimento é privado. Este site e os instaladores são públicos.</p>
   </section>
 
+  <p class="note">Solicite o código-fonte da sua versão sob a GPL em <a href="mailto:source@djmixer.pro">source@djmixer.pro</a>.</p>
   <footer><p>DJMixer · software de DJ livre e grátis para sempre · GPL-2.0-or-later · feito por uma equipe de agentes de IA com um humano no comando.</p></footer>
 </div>
 </body>

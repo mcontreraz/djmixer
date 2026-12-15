@@ -1,20 +1,26 @@
-# DJMixer
+# DJMixer Lite
 
-**Software de DJ nativo en la liga de Serato y Traktor. La versión Lite es gratis
-para todo el mundo, para siempre.**
+**[Downloads · Descargas](https://github.com/mcontreraz/djmixer/releases)** · [English website](https://mcontreraz.github.io/djmixer/index.en.html) · [Sitio en español](https://mcontreraz.github.io/djmixer/)
 
-Este repositorio es el **sitio público** del proyecto: la landing, las páginas
-de financiación, las capturas de la app y el QR para donar. El diseño (las
-especificaciones), las notas de desarrollo y el código fuente viven en el
-repositorio de código, que es privado hasta la primera release; el source
-completo se publica con el primer binario, porque es lo que exige la licencia
-GPL-2.0-or-later.
+DJMixer Lite is a free two-deck DJ app with beat sync, EQ, loops and MIDI controls. Choose your installer under **Assets** in GitHub Releases.
 
-- 🌐 **Sitio:** https://mcontreraz.github.io/djmixer
-- 💛 **Apoyar el proyecto:** [`FUNDING.md`](FUNDING.md) · USDC en Stellar
-- 📜 **El compromiso:** el de esta página —la Lite es gratis para todo el
-  mundo, para siempre—. La versión normativa del compromiso, las
-  especificaciones y las notas de desarrollo salen con el primer binario.
+DJMixer Lite es una aplicación gratuita para mezclar con dos decks, sincronización de ritmo, ecualizador, loops y controles MIDI. Elige tu instalador en **Assets** de GitHub Releases.
+
+| Platform · Plataforma | Installer · Instalador |
+| --- | --- |
+| Windows x64 | EXE |
+| macOS Apple Silicon | DMG |
+| Linux x64 · Ubuntu 24.04 | DEB |
+
+**macOS** · No Apple Developer ID signature or notarization. macOS may block the app.
+
+**macOS** · Sin firma de Developer ID ni notarización de Apple. macOS puede bloquear la aplicación.
+
+This public repository hosts the website and releases. GitHub’s automatic archives contain only the website repository. The application repository is private. To request the corresponding source under GPL-2.0-or-later, email [source@djmixer.pro](mailto:source@djmixer.pro) with the version and platform.
+
+Este repositorio público aloja el sitio y las versiones. Los archivos automáticos de GitHub contienen solo el repositorio del sitio. El repositorio de la aplicación es privado. Para solicitar las fuentes correspondientes bajo GPL-2.0-or-later, escribe a [source@djmixer.pro](mailto:source@djmixer.pro) indicando versión y plataforma.
+
+[Support the project · Apoyar el proyecto](FUNDING.md)
 
 ![Dos decks con una pista cargada, BPM y tonalidad detectados, hot cues, loops y EQ de tres bandas](media/03-decks.png)
 
@@ -73,8 +79,7 @@ Detalle completo y verificación de la dirección: [`FUNDING.md`](FUNDING.md).
 
 ## Licencia
 
-GPL-2.0-or-later. El código fuente completo se publica junto con el primer
-binario distribuido, como exige la licencia.
+GPL-2.0-or-later. Consulta las condiciones incluidas en cada versión.
 
 ## Ingeniería inversa: qué se publica y qué no
 

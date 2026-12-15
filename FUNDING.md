@@ -10,8 +10,8 @@ software engineer and music lover. The goal is simple: **any DJ who wants to be 
 DJ should be able to start without paying monthly fees or buying expensive
 software.**
 
-- Latest work: the `main` branch of this repository.
-- Licence: GPL-2.0-or-later (the complete source ships with every binary).
+- Downloads are available through GitHub Releases.
+- Licence: GPL-2.0-or-later.
 - Runtime: native C++17 / Qt 6 (QML), real-time audio — not a web wrapper.
 
 ---
@@ -30,11 +30,7 @@ loading a track, mixing, looping, cueing and syncing are Lite features, forever.
 
 ---
 
-**Código fuente:** se publica completo junto con el primer binario
-(obligación de GPL-2.0-or-later). **El repositorio del código fuente es
-privado hasta la primera release**; el repositorio público es el sitio del
-proyecto: la página de financiación, las capturas, las notas de desarrollo y
-las especificaciones técnicas.
+**[Download DJMixer Lite · Descargar DJMixer Lite](https://github.com/mcontreraz/djmixer/releases)** — Windows (EXE), macOS (DMG), Linux (DEB).
 
 ## The promise
 
@@ -50,17 +46,11 @@ and priority support are the candidates under discussion with the community —
 and never the essentials of mixing. The basics stay in the Lite, free,
 permanently. No date is announced for the Pro.
 
-The full commitment is versioned in the project promise document, which ships
-with the first binary together with the source. If any other page ever
-contradicts it, that document wins.
+The Lite edition remains free for everyone.
 
 ## Sponsor levels
 
-**First goal: USDC 99 — this is the launch key.** The single donation that
-signs and notarizes the macOS binary (Apple Developer Program). Until the
-Apple Developer account exists, the release ships with a Gatekeeper warning
-and four release issues stay blocked. USDC 99 today moves the Lite v1 out the
-door; the rest of the milestone can come after.
+**USDC 99 per year** covers the Apple Developer Program for macOS signing and notarization. The current macOS build may trigger a Gatekeeper warning.
 
 | Amount | What it covers |
 |---|---|
@@ -182,12 +172,9 @@ smaller feature list.
 - **No custody, no keys, no trading.** The project never holds or moves funds
   on anyone's behalf.
 
-## Why open source?
+## Distribution
 
-Because GPL-2.0 is what makes the promise credible: anyone can read the
-source, build it, fork it, and ship it. The plan (Lite free forever → paid
-Pro, built from a de-GPL'd core) and the launch sequence are written down in
-the project documents, which ship with the first binary.
+DJMixer Lite is distributed under GPL-2.0-or-later. See the terms included with each release.
 
 ## Transparency
 
