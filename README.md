@@ -16,9 +16,9 @@ DJMixer Lite es una aplicación gratuita para mezclar con dos decks, sincronizac
 
 **macOS** · Sin firma de Developer ID ni notarización de Apple. macOS puede bloquear la aplicación.
 
-This public repository hosts the website and releases. GitHub’s automatic archives contain only the website repository. The application repository is private. To request the corresponding source under GPL-2.0-or-later, email [source@djmixer.pro](mailto:source@djmixer.pro) with the version and platform.
+This public repository hosts the website and releases. GitHub’s automatic archives contain only the website repository. The application repository is private.
 
-Este repositorio público aloja el sitio y las versiones. Los archivos automáticos de GitHub contienen solo el repositorio del sitio. El repositorio de la aplicación es privado. Para solicitar las fuentes correspondientes bajo GPL-2.0-or-later, escribe a [source@djmixer.pro](mailto:source@djmixer.pro) indicando versión y plataforma.
+Este repositorio público aloja el sitio y las versiones. Los archivos automáticos de GitHub contienen solo el repositorio del sitio. El repositorio de la aplicación es privado.
 
 [Support the project · Apoyar el proyecto](FUNDING.md)
 
